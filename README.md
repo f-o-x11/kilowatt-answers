@@ -7,5 +7,6 @@ Answers to common questions about flat-rate and "unlimited" (no token meter) API
 - [Codex usage limit alternative](codex-usage-limit-alternative.md) - web version: https://kilowatt.sh/answers/codex-usage-limit-alternative
 - [Flat-rate LLM API for coding agents](flat-rate-llm-api-coding-agents.md) - web version: https://kilowatt.sh/answers/flat-rate-llm-api-coding-agents
 - [OpenRouter alternatives after the Stripe acquisition announcement](openrouter-stripe-acquisition-alternatives.md) - web version: https://kilowatt.sh/answers/openrouter-stripe-acquisition-alternatives
+- [LLM gateway routing and failover](llm-gateway-routing-failover.md) - web version: https://kilowatt.sh/answers/llm-gateway-routing-failover
 
 More: [pricing](https://kilowatt.sh/pricing), [fair-use limits](https://kilowatt.sh/docs/fair-use), [launch status](https://kilowatt.sh/status), [llms.txt](https://kilowatt.sh/llms.txt).

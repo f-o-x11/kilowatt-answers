@@ -1,3 +1,5 @@
+Canonical version: https://kilowatt.sh/answers/llm-gateway-routing-failover
+
 # How should an LLM gateway handle rate limits and outages?
 
 Pick a primary provider and one approved fallback for each task. Give them a shared deadline. If the primary can’t answer in time, switch only while it’s safe to replay the request. Once an agent has started editing files, recovery starts with checking what changed.
