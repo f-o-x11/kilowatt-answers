@@ -1,0 +1,18 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  "provider": {
+    "kilowatt": {
+      "npm": "@ai-sdk/openai-compatible",
+      "name": "Kilowatt",
+      "options": {
+        "baseURL": "https://api.kilowatt.sh/v1",
+        "apiKey": "{env:KILOWATT_API_KEY}"
+      },
+      "models": {
+        "auto": { "name": "Kilowatt auto" },
+        "inkling-2-mini": { "name": "Inkling 2 Mini" }
+      }
+    }
+  },
+  "model": "kilowatt/auto"
+}

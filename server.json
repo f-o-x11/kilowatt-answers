@@ -1,0 +1,14 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "sh.kilowatt/kilowatt",
+  "title": "Kilowatt",
+  "description": "Flat-rate LLM API catalog, live founding pricing, model lineup, waitlist, referrals, and checkout.",
+  "websiteUrl": "https://kilowatt.sh/docs/mcp",
+  "version": "1.0.0",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://kilowatt.sh/mcp"
+    }
+  ]
+}
